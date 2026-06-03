@@ -8,7 +8,7 @@ Fast, minimal data quality profiler for CSV datasets. No config files, no YAML, 
 git clone (https://github.com/Akram-ii/nullhunt.git)
 cd nullhunt
 pip install -e .
-
+```
 ## Usage
 
 ```bash
