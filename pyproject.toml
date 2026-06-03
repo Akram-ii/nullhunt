@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nullhunt"
+version = "0.1.0"
+description = "Fast data quality profiler for CSV datasets"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "typer[all]>=0.12",
+    "pandas>=2.0",
+    "rich>=13.0",
+]
+
+[project.scripts]
+nullhunt = "nullhunt.main:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["nullhunt*"]
